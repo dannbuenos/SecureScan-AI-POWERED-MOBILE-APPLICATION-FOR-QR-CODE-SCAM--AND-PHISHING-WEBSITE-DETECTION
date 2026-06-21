@@ -1,0 +1,6 @@
+{
+    "semgrep.scan.onlyGitDirty": false,
+    "java.configuration.updateBuildConfiguration": "automatic",
+    "snyk.advanced.autoSelectOrganization": true,
+    "snyk.advanced.organization": "43e99df3-cae1-4f6f-b4c8-6c142c21b613"
+}
